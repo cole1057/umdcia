@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIA | THE ANALYTICAL MONOLITH</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        surface: '#131313',
+                        'surface-high': '#2a2a2a',
+                        'surface-lowest': '#0e0e0e',
+                        maroon: '#800000',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        * { border-radius: 0px !important; scroll-behavior: smooth; }
+        body { background-color: #131313; color: #e5e2e1; }
+        .data-grid {
+            background-image: radial-gradient(circle, #2a2a2a 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-surface-high px-8 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-4">
+            <img src="CIAlogo.png" alt="CIA Logo" class="h-8 w-auto brightness-150">
+            <div class="h-6 w-[1px] bg-surface-high"></div>
+            <span class="text-[10px] font-black tracking-[0.3em] uppercase opacity-80">Terminal v3.0</span>
+        </div>
+        <div class="hidden md:flex gap-12 items-center">
+            <a href="#lab" class="text-[10px] font-bold tracking-[0.2em] uppercase hover:text-maroon transition-colors">The Lab</a>
+            <a href="#cohort" class="text-[10px] font-bold tracking-[0.2em] uppercase hover:text-maroon transition-colors">The Cohort</a>
+            <a href="#outcomes" class="text-[10px] font-bold tracking-[0.2em] uppercase hover:text-maroon transition-colors">Outcomes</a>
+            <button class="bg-maroon px-6 py-2 text-[10px] font-black tracking-[0.2em] uppercase hover:brightness-125 transition-all">Apply Now</button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="gateway" class="relative min-h-screen flex items-center px-8 md:px-24 pt-20 data-grid">
+            <div class="max-w-4xl z-10">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-2 h-2 bg-maroon animate-pulse"></div>
+                    <span class="text-[10px] font-bold tracking-[0.4em] uppercase text-maroon">System Online // Institutional Access</span>
+                </div>
+                <h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-[0.9] mb-8">
+                    ARCHITECTS OF <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-600">BEHAVIORAL DATA.</span>
+                </h1>
+                <p class="text-xl md:text-2xl font-light text-gray-400 max-w-2xl leading-relaxed mb-12">
+                    The Consumer Insights & Analytics program is an elite research initiative dedicated to the high-fidelity synthesis of market intelligence.
+                </p>
+                <div class="flex flex-col md:flex-row gap-6">
+                    <button class="bg-maroon px-12 py-5 font-bold uppercase tracking-widest text-sm hover:scale-[1.02] transition-transform">
+                        Verify Credentials
+                    </button>
+                    <a href="#lab" class="border border-surface-high flex items-center justify-center px-12 py-5 font-bold uppercase tracking-widest text-sm hover:bg-surface-high transition-colors text-center">
+                        Explore The Lab
+                    </a>
+                </div>
+            </div>
+            <div class="absolute right-0 top-0 h-full w-1/3 bg-surface-lowest hidden lg:block opacity-50 border-l border-surface-high"></div>
+        </section>
+
+        <section id="lab" class="py-32 px-8 md:px-24 bg-surface-lowest border-y border-surface-high">
+            <div class="flex flex-col lg:flex-row gap-20 items-center">
+                <div class="flex-1 space-y-10">
+                    <span class="bg-maroon/10 text-maroon px-4 py-2 text-[10px] font-black tracking-widest uppercase">Node 01: Physical Infrastructure</span>
+                    <h2 class="text-5xl font-black tracking-tighter">THE ANALYTICS COMMAND CENTER.</h2>
+                    <p class="text-gray-400 leading-relaxed text-lg">
+                        The Lab is a 24/7 restricted-access environment equipped with the same technological stack utilized by McKinsey and the Big Five. This is where data becomes decision-grade intelligence.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4 text-sm font-bold tracking-wide">
+                            <span class="material-symbols-outlined text-maroon">check_box_outline_blank</span>
+                            EYE-TRACKING & BIOMETRIC ARRAYS
+                        </li>
+                        <li class="flex items-center gap-4 text-sm font-bold tracking-wide">
+                            <span class="material-symbols-outlined text-maroon">check_box_outline_blank</span>
+                            ENTERPRISE SQL & PYTHON WORKSTATIONS
+                        </li>
+                        <li class="flex items-center gap-4 text-sm font-bold tracking-wide">
+                            <span class="material-symbols-outlined text-maroon">check_box_outline_blank</span>
+                            REAL-TIME MARKET DATA FEEDS
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex-1 relative group">
+                    <div class="absolute -top-4 -left-4 w-full h-full border border-maroon opacity-20 group-hover:opacity-100 transition-opacity"></div>
+                    <img src="TheLabimg.jpg" alt="The Lab" class="relative grayscale hover:grayscale-0 transition-all duration-700 aspect-video object-cover">
+                    <div class="absolute bottom-4 right-4 bg-maroon p-6">
+                        <span class="text-2xl font-black italic tracking-tighter">SECURE ACCESS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cohort" class="py-32 px-8 md:px-24 bg-surface">
+            <div class="text-center mb-24">
+                <span class="text-maroon font-bold text-xs tracking-[0.5em] uppercase">Human Capital</span>
+                <h2 class="text-6xl font-black tracking-tighter mt-4">THE ELITE COHORT.</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-surface-high p-12 border-l-4 border-maroon">
+                    <img src="Cohortimg1.jpg" alt="Cohort Member" class="w-24 h-24 mb-8 grayscale border border-white/10">
+                    <h4 class="text-2xl font-black tracking-tight mb-4">Shelby Henninger</h4>
+                    <p class="text-gray-400 italic mb-8">"The CIA Program was the most transformative decision of my college career. I built a community that operates at a level I didn't think possible."</p>
+                    <span class="text-[10px] font-bold tracking-widest uppercase opacity-50">Analyst @ Hearth & Home Technologies</span>
+                </div>
+                <div class="flex flex-col justify-center space-y-8 px-8">
+                    <h3 class="text-3xl font-bold italic">"We don't just study data; we architect it."</h3>
+                    <p class="text-gray-500">Admissions are strictly limited to 12 analysts per cycle. This ensures high-fidelity collaboration and direct mentorship from the Director.</p>
+                    <button class="w-fit text-[10px] font-black tracking-widest uppercase border-b-2 border-maroon pb-2 hover:text-maroon transition-all">Review Selection Criteria</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="outcomes" class="py-32 bg-maroon text-white">
+            <div class="px-8 md:px-24 flex flex-col md:flex-row justify-between items-center gap-12">
+                <div class="max-w-2xl">
+                    <h2 class="text-7xl font-black tracking-tighter mb-8 leading-none">100% PLACEMENT <br/>RATE.</h2>
+                    <p class="text-xl font-medium opacity-80 leading-relaxed">
+                        Every graduate of the CIA program is currently deployed in a high-impact analytical role. Our graduates command the highest starting salaries in the Labovitz School.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="border-l border-white/30 pl-8 py-4">
+                        <span class="block text-4xl font-black">$72K+</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest opacity-60 text-white/70">Avg. Starting Base</span>
+                    </div>
+                    <div class="border-l border-white/30 pl-8 py-4">
+                        <span class="block text-4xl font-black">Top 1%</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest opacity-60 text-white/70">LSBE Performance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-surface-lowest grayscale opacity-40 hover:opacity-100 transition-opacity">
+            <div class="flex flex-wrap justify-center gap-12 md:gap-24 px-8">
+                <img src="3m-logo-0.png" alt="3M" class="h-8 w-auto">
+                <img src="Target-Logo.png" alt="Target" class="h-8 w-auto">
+                <img src="Delta-Logo.png" alt="Delta" class="h-8 w-auto">
+                <img src="Xcel-energy.svg.png" alt="Xcel" class="h-8 w-auto">
+                <img src="epub_Hormel-Foods-logo_webp.webp" alt="Hormel" class="h-8 w-auto">
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-24 px-8 md:px-24 bg-surface border-t-4 border-maroon">
+        <div class="flex flex-col md:flex-row justify-between items-start gap-12">
+            <div>
+                <img src="CIAlogo.png" alt="CIA Logo" class="h-10 w-auto mb-6">
+                <p class="text-[10px] font-bold tracking-[0.2em] uppercase opacity-50">
+                    Consumer Insights & Analytics<br/>
+                    University of Minnesota Duluth<br/>
+                    © 2026 THE ANALYTICAL MONOLITH
+                </p>
+            </div>
+            <div class="flex gap-24">
+                <div class="flex flex-col gap-4">
+                    <span class="text-maroon text-[10px] font-black tracking-widest uppercase">Institutional</span>
+                    <a href="#" class="text-xs font-bold hover:text-maroon">Privacy Policy</a>
+                    <a href="mailto:ssharkey@d.umn.edu" class="text-xs font-bold hover:text-maroon">Contact Admin</a>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <span class="text-maroon text-[10px] font-black tracking-widest uppercase">System</span>
+                    <a href="#" class="text-xs font-bold hover:text-maroon">Lab Protocols</a>
+                    <a href="#" class="text-xs font-bold hover:text-maroon">Login</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
